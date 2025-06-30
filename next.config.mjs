@@ -12,6 +12,14 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  webpack: (config, { dev, isServer }) => {
+    if (dev && !isServer) {
+      config.ignoreWarnings = [
+        { module: /node_modules/, message: /Extra attributes from the server/ },
+      ];
+    }
+    return config;
+  },
 }
 
 export default nextConfig
