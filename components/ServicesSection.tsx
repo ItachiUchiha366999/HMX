@@ -118,21 +118,21 @@ export default function ServicesSection() {
     <div ref={sectionRef} className="relative w-full min-h-screen overflow-hidden bg-black flex items-center justify-center">
       {activeIndex >= 0 && activeIndex < serviceNames.length && (
         <div ref={cardRef} className="w-full h-full flex items-center justify-center">
-          <div className="flex w-full h-full max-w-7xl mx-auto items-center justify-between px-12">
+          <div className="flex flex-col md:flex-row w-full h-full max-w-7xl mx-auto items-center justify-between px-4 md:px-12 gap-8 md:gap-0">
             {/* Left: Service Name */}
             <motion.div
-              className="flex-1 flex flex-col items-center justify-center"
+              className="flex-1 flex flex-col items-center justify-center mb-6 md:mb-0"
               key={`left-${activeIndex}`}
               initial={{ opacity: 0, y: 40 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, ease: 'easeOut' }}
             >
-              <h1 className="text-white text-5xl md:text-6xl font-extrabold uppercase text-center drop-shadow-lg orbitron">
+              <h1 className="text-white text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold uppercase text-center drop-shadow-lg orbitron">
                 {serviceNames[activeIndex]}
               </h1>
             </motion.div>
             {/* Progress Bar Between Columns */}
-            <div className="h-3/4 w-3 flex flex-col items-center justify-center">
+            <div className="h-16 w-2 md:h-3/4 md:w-3 flex flex-col items-center justify-center my-4 md:my-0">
               <StarBorder as="div" className="relative w-full h-full rounded-full" color="cyan" speed="5s" thickness={3}>
                 <div className="w-full h-full rounded-full bg-gray-200/70 relative overflow-hidden">
                   <motion.div
@@ -160,7 +160,7 @@ export default function ServicesSection() {
               transition={{ duration: 0.7, ease: 'easeOut', delay: 0.1 }}
             >
               <motion.div
-                className="w-[400px] h-[300px] overflow-hidden shadow-lg mb-8 bg-black"
+                className="w-full max-w-xs sm:max-w-md md:max-w-lg h-48 sm:h-64 md:h-[300px] overflow-hidden shadow-lg mb-6 md:mb-8 bg-black"
                 style={{ clipPath: 'polygon(0 0, 100% 0, 100% 85%, 90% 100%, 0 100%)' }}
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -173,7 +173,7 @@ export default function ServicesSection() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, ease: 'easeOut', delay: 0.15 }}
-                className="w-[400px] text-base !text-white font-medium mt-4 drop-shadow-lg orbitron"
+                className="w-full max-w-xs sm:max-w-md md:max-w-lg text-sm sm:text-base md:text-lg !text-white font-medium mt-2 md:mt-4 drop-shadow-lg orbitron text-center"
               >
                 {servicesCopy[activeIndex]}
               </motion.div>
