@@ -57,6 +57,7 @@ export function MonochromeContactWizard({ isOpen, onClose }: ContactWizardProps)
   const [currentStep, setCurrentStep] = useState(0)
   const [formData, setFormData] = useState<FormData>(initialFormData)
   const [isClosing, setIsClosing] = useState(false)
+  const [inputValue, setInputValue] = useState("")
 
   const totalSteps = steps.length
 
@@ -128,7 +129,7 @@ export function MonochromeContactWizard({ isOpen, onClose }: ContactWizardProps)
                 value={formData.name}
                 onChange={(e) => handleChange("name", e.target.value)}
                 placeholder="JOHN DOE"
-                className="w-full max-w-md mx-auto bg-gray-800/60 backdrop-blur-sm border-white/30 rounded-full px-8 py-6 text-xl text-center text-white placeholder:text-gray-400 focus:ring-2 focus:ring-white/50 focus:bg-gray-800/80 transition-all duration-500 monochrome-input monochrome-button uppercase"
+                className="w-full max-w-md mx-auto bg-gray-800/10 backdrop-blur-sm border-white/30 rounded-full px-8 py-6 text-xl text-center text-white placeholder:text-gray-400 focus:ring-2 focus:ring-white/50 focus:bg-gray-800/20 transition-all duration-500 monochrome-input monochrome-button uppercase"
                 onKeyPress={(e) => e.key === "Enter" && canProceed() && handleNext()}
                 autoFocus
               />
@@ -145,14 +146,21 @@ export function MonochromeContactWizard({ isOpen, onClose }: ContactWizardProps)
               transition={{ delay: 0.2, type: "spring", stiffness: 200, damping: 20 }}
             >
               <Input
-                value={formData.goal.join(", ")}
-                readOnly
-                placeholder="SELECT YOUR GOALS..."
-                className="w-full max-w-md mx-auto bg-gray-800/60 backdrop-blur-sm border-white/30 rounded-full px-8 py-6 text-xl text-center text-white placeholder:text-gray-400 focus:ring-2 focus:ring-white/50 focus:bg-gray-800/80 transition-all duration-200 monochrome-input monochrome-button mb-8 uppercase cursor-pointer"
-                onKeyDown={(e) => {
-                  if (e.key === "Enter" && formData.goal.length > 0) handleNext();
+                value={inputValue || formData.goal.join(", ")}
+                placeholder="SELECT OR TYPE YOUR GOALS..."
+                className="w-full max-w-md mx-auto bg-gray-800/10 backdrop-blur-sm border-white/30 rounded-full px-8 py-6 text-xl text-center text-white placeholder:text-gray-400 focus:ring-2 focus:ring-white/50 focus:bg-gray-800/20 transition-all duration-200 monochrome-input monochrome-button mb-8 uppercase cursor-pointer"
+                onChange={e => setInputValue(e.target.value)}
+                onKeyDown={e => {
+                  if (e.key === "Enter" && inputValue.trim().length > 0) {
+                    const newGoal = inputValue.trim().toUpperCase();
+                    if (!formData.goal.includes(newGoal)) {
+                      handleChange("goal", [...formData.goal, newGoal]);
+                    }
+                    setInputValue("");
+                  } else if (e.key === "Enter" && formData.goal.length > 0 && !inputValue) {
+                    handleNext();
+                  }
                 }}
-                tabIndex={-1}
               />
             </motion.div>
             <motion.div className="flex flex-wrap justify-center gap-3">
@@ -181,7 +189,7 @@ export function MonochromeContactWizard({ isOpen, onClose }: ContactWizardProps)
                           handleChange("goal", [...formData.goal, goal])
                         }
                       }}
-                      className={`monochrome-button bg-gray-700/50 hover:bg-white/20 text-white border border-white/30 rounded-full px-3 py-2 text-xs sm:text-sm transition-all duration-100 backdrop-blur-sm uppercase font-semibold ${selected ? "ring-2 ring-white bg-white/20 text-black" : ""} focus:outline-none focus:ring-2 focus:ring-white hover:ring-2 hover:ring-white`}
+                      className={`monochrome-button bg-gray-700/10 hover:bg-white/10 text-white border border-white/30 rounded-full px-3 py-2 text-xs sm:text-sm transition-all duration-100 backdrop-blur-sm uppercase font-semibold ${selected ? "ring-2 ring-white bg-white/10 text-black" : ""} focus:outline-none focus:ring-2 focus:ring-white hover:ring-2 hover:ring-white`}
                     >
                       {goal}
                       {selected && <span className="ml-2">✓</span>}
@@ -205,7 +213,7 @@ export function MonochromeContactWizard({ isOpen, onClose }: ContactWizardProps)
                 value={formData.email}
                 onChange={(e) => handleChange("email", e.target.value)}
                 placeholder="your@email.com"
-                className="w-full max-w-md mx-auto bg-gray-800/60 backdrop-blur-sm border-white/30 rounded-full px-8 py-6 text-xl text-center text-white placeholder:text-gray-400 focus:ring-2 focus:ring-white/50 transition-all duration-500 monochrome-input monochrome-button uppercase"
+                className="w-full max-w-md mx-auto bg-gray-800/10 backdrop-blur-sm border-white/30 rounded-full px-8 py-6 text-xl text-center text-white placeholder:text-gray-400 focus:ring-2 focus:ring-white/50 transition-all duration-500 monochrome-input monochrome-button uppercase"
                 onKeyPress={(e) => e.key === "Enter" && isValidEmail(formData.email) && handleNext()}
                 autoFocus
               />

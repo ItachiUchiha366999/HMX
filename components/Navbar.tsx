@@ -61,7 +61,7 @@ export default function Navbar({ heroRef, footerRef }: NavComponentProps) {
     <div className="flex items-center space-x-2">
       {navItems.map((item) => (
         <div key={item.name} className="group relative">
-          <button className="text-white font-medium text-xs tracking-wider hover:text-black hover:bg-white transition-all duration-300 px-3 py-2 rounded-full flex items-center space-x-2 touch-manipulation active:bg-white active:text-black min-h-[40px]">
+          <button className="text-white font-medium text-xs tracking-wider hover:text-black hover:bg-white transition-all duration-300 px-3 py-2 rounded-full flex items-center space-x-2 touch-manipulation active:bg-white active:text-black min-h-[40px] orbitron">
             <span className={`${item.width} text-center inline-block`}>{item.name}</span>
             {item.hasDropdown && (
               <Plus
@@ -84,11 +84,11 @@ export default function Navbar({ heroRef, footerRef }: NavComponentProps) {
           <div className="max-w-7xl mx-auto px-6">
             <div className="flex items-center justify-between h-20">
               {/* Hanumatrix text on the left */}
-              <span className="text-white font-bold text-xl tracking-wide select-none">Hanumatrix</span>
+              <span className="text-white font-bold text-xl tracking-wide select-none orbitron">Hanumatrix</span>
               {/* Desktop Navigation & CTA on the right */}
               <div className="hidden lg:flex items-center space-x-6">
                 <NavigationItems />
-                <button className="text-white font-medium text-sm tracking-wider hover:text-black hover:bg-white transition-all duration-300 px-6 py-2 rounded-full touch-manipulation active:bg-white active:text-black border border-white hover:border-transparent">
+                <button className="text-white font-medium text-sm tracking-wider hover:text-black hover:bg-white transition-all duration-300 px-6 py-2 rounded-full touch-manipulation active:bg-white active:text-black border border-white hover:border-transparent orbitron">
                   GET IN TOUCH
                 </button>
               </div>
@@ -108,7 +108,7 @@ export default function Navbar({ heroRef, footerRef }: NavComponentProps) {
                   {navItems.map((item) => (
                     <button
                       key={item.name}
-                      className="block w-full text-left text-white font-medium text-sm tracking-wider hover:text-cyan-400 transition-colors duration-300 py-3 touch-manipulation active:text-cyan-400"
+                      className="block w-full text-left text-white font-medium text-sm tracking-wider hover:text-cyan-400 transition-colors duration-300 py-3 touch-manipulation active:text-cyan-400 orbitron"
                     >
                       <span className="flex items-center justify-between">
                         <span>{item.name}</span>
@@ -117,7 +117,7 @@ export default function Navbar({ heroRef, footerRef }: NavComponentProps) {
                     </button>
                   ))}
                   <div className="pt-4 space-y-3 border-t border-gray-800">
-                    <button className="block w-full text-white font-medium text-sm tracking-wider hover:text-cyan-400 transition-colors duration-300 py-3 text-left touch-manipulation active:text-cyan-400">
+                    <button className="block w-full text-white font-medium text-sm tracking-wider hover:text-cyan-400 transition-colors duration-300 py-3 text-left touch-manipulation active:text-cyan-400 orbitron">
                       GET IN TOUCH
                     </button>
                   </div>
@@ -141,7 +141,7 @@ export default function Navbar({ heroRef, footerRef }: NavComponentProps) {
               {/* Scroll to top button */}
               <button
                 onClick={scrollToTop}
-                className="text-white hover:text-cyan-400 transition-colors duration-300 p-2 hover:bg-gray-800 rounded-full touch-manipulation active:text-cyan-400 active:bg-gray-800"
+                className="text-white hover:text-cyan-400 transition-colors duration-300 p-2 hover:bg-gray-800 rounded-full touch-manipulation active:text-cyan-400 active:bg-gray-800 orbitron"
                 aria-label="Scroll to top"
               >
                 <ArrowUp className="w-5 h-5" />
@@ -153,7 +153,7 @@ export default function Navbar({ heroRef, footerRef }: NavComponentProps) {
               </div>
 
               {/* CTA Button */}
-              <button className="bg-cyan-400 text-black font-medium text-xs tracking-wider hover:bg-white transition-all duration-300 px-4 py-2 rounded-full whitespace-nowrap touch-manipulation active:bg-white active:text-black">
+              <button className="bg-cyan-400 text-black font-medium text-xs tracking-wider hover:bg-white transition-all duration-300 px-4 py-2 rounded-full whitespace-nowrap touch-manipulation active:bg-white active:text-black orbitron">
                 GET IN TOUCH
               </button>
             </div>

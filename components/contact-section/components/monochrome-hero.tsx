@@ -42,21 +42,6 @@ export function MonochromeHero() {
       initial="hidden"
       animate="visible"
     >
-      <motion.div
-        className="absolute top-8 left-8 z-50"
-        variants={itemVariants}
-        whileHover={{ scale: 1.05 }}
-        whileTap={{ scale: 0.95 }}
-      >
-        <Button
-          variant="outline"
-          className="monochrome-button bg-black/10 border-white/30 text-white hover:bg-white/10 hover:border-white/50 rounded-full px-6 py-3 transition-all duration-300 backdrop-blur-sm group font-medium"
-        >
-          <Menu className="w-5 h-5 mr-2 group-hover:rotate-180 transition-transform duration-500" />
-          MENU
-        </Button>
-      </motion.div>
-
       <motion.div className="flex-1 max-w-5xl pt-20" variants={itemVariants}>
         <div className="space-y-8">
           <motion.h1
@@ -114,7 +99,7 @@ export function MonochromeHero() {
           >
             <Button
               onClick={() => setIsWizardOpen(true)}
-              className="monochrome-button bg-white/80 hover:bg-gray-100/80 text-black font-semibold px-8 py-4 rounded-full text-lg transition-all duration-300 hover:scale-105 group relative overflow-hidden shadow-xl border border-white/30"
+              className="monochrome-button bg-white/40 hover:bg-gray-100/40 text-black font-semibold px-8 py-4 rounded-full text-lg transition-all duration-300 hover:scale-105 group relative overflow-hidden shadow-xl border border-white/30"
             >
               <motion.div
                 className="absolute inset-0 bg-gradient-to-r from-black/10 to-transparent"

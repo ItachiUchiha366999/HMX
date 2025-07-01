@@ -43,9 +43,9 @@ export function MonochromeBackground() {
 
       // Fine-tuned circles for subtlety
       const circles = [
-        { radius: 140, dots: 16, speed: 0.7 + mouseDistX, opacity: 0.5, size: 1.7 },
-        { radius: 240, dots: 28, speed: -0.5 + mouseDistY, opacity: 0.35, size: 1.3 },
-        { radius: 340, dots: 36, speed: 0.3 + mouseDistX * 0.5, opacity: 0.22, size: 1.1 },
+        { radius: 140, dots: 16, speed: 0.7 + mouseDistX, opacity: 0.85, size: 2.2 },
+        { radius: 240, dots: 28, speed: -0.5 + mouseDistY, opacity: 0.65, size: 1.7 },
+        { radius: 340, dots: 36, speed: 0.3 + mouseDistX * 0.5, opacity: 0.45, size: 1.4 },
       ]
 
       circles.forEach((circle, circleIndex) => {
@@ -60,8 +60,8 @@ export function MonochromeBackground() {
 
           const pulse = Math.sin(time * 1.2 + i * 0.1 + mouseEffect * 0.05) * 0.2 + 0.7
           const size = circle.size * pulse * (1 + mouseEffect * 0.01)
-          const brightness = 40 + pulse * 18 + mouseEffect * 1.2
-          const opacity = circle.opacity * pulse * 0.8
+          const brightness = 70 + pulse * 28 + mouseEffect * 2.2
+          const opacity = circle.opacity * pulse * 1.1
 
           ctx.fillStyle = `rgba(${brightness * 2.55}, ${brightness * 2.55}, ${brightness * 2.55}, ${opacity})`
 

@@ -8,6 +8,7 @@ import { motion } from 'framer-motion';
 import SplitType from 'split-type';
 // @ts-ignore
 import Lenis from 'lenis';
+import StarBorder from './StarBorder';
 
 const serviceNames = [
   "AI BUSINESS SOLUTIONS",
@@ -115,44 +116,68 @@ export default function ServicesSection() {
 
   return (
     <div ref={sectionRef} className="relative w-full min-h-screen overflow-hidden bg-black flex items-center justify-center">
-      {/* Progress Bar */}
-      <div className="absolute left-8 top-1/2 -translate-y-1/2 h-3/4 w-2 flex flex-col items-center z-20">
-        <div className="relative w-full h-full bg-gray-200 rounded-full">
-          <div
-            className="absolute left-0 top-0 w-full bg-black rounded-full transition-all duration-300"
-            style={{
-              height: `${((activeIndex + 1) / serviceNames.length) * 100}%`
-            }}
-          />
-        </div>
-      </div>
       {activeIndex >= 0 && activeIndex < serviceNames.length && (
         <div ref={cardRef} className="w-full h-full flex items-center justify-center">
           <div className="flex w-full h-full max-w-7xl mx-auto items-center justify-between px-12">
             {/* Left: Service Name */}
-            <div className="flex-1 flex flex-col items-center justify-center">
-              <h1 className="text-white text-5xl md:text-6xl font-extrabold uppercase text-center drop-shadow-lg">
+            <motion.div
+              className="flex-1 flex flex-col items-center justify-center"
+              key={`left-${activeIndex}`}
+              initial={{ opacity: 0, y: 40 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.7, ease: 'easeOut' }}
+            >
+              <h1 className="text-white text-5xl md:text-6xl font-extrabold uppercase text-center drop-shadow-lg orbitron">
                 {serviceNames[activeIndex]}
               </h1>
+            </motion.div>
+            {/* Progress Bar Between Columns */}
+            <div className="h-3/4 w-3 flex flex-col items-center justify-center">
+              <StarBorder as="div" className="relative w-full h-full rounded-full" color="cyan" speed="5s" thickness={3}>
+                <div className="w-full h-full rounded-full bg-gray-200/70 relative overflow-hidden">
+                  <motion.div
+                    className="absolute left-0 top-0 w-full bg-black rounded-full"
+                    initial={false}
+                    animate={{ height: `${((activeIndex + 1) / serviceNames.length) * 100}%` }}
+                    transition={{ type: 'spring', stiffness: 120, damping: 22 }}
+                    style={{
+                      position: 'absolute',
+                      left: 0,
+                      top: 0,
+                      width: '100%',
+                      background: 'black',
+                    }}
+                  />
+                </div>
+              </StarBorder>
             </div>
             {/* Right: Image and Description */}
-            <div className="flex-1 flex flex-col items-center justify-center">
-              <div
+            <motion.div
+              className="flex-1 flex flex-col items-center justify-center"
+              key={`right-${activeIndex}`}
+              initial={{ opacity: 0, y: 40 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.7, ease: 'easeOut', delay: 0.1 }}
+            >
+              <motion.div
                 className="w-[400px] h-[300px] overflow-hidden shadow-lg mb-8 bg-black"
                 style={{ clipPath: 'polygon(0 0, 100% 0, 100% 85%, 90% 100%, 0 100%)' }}
+                initial={{ opacity: 0, y: 30 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, ease: 'easeOut' }}
               >
                 <img src={serviceImages[activeIndex]} alt={serviceNames[activeIndex]} className="w-full h-full object-cover" />
-              </div>
+              </motion.div>
               <motion.div
                 key={activeIndex}
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5 }}
-                className="w-[400px] text-base !text-white font-medium mt-4 drop-shadow-lg"
+                transition={{ duration: 0.6, ease: 'easeOut', delay: 0.15 }}
+                className="w-[400px] text-base !text-white font-medium mt-4 drop-shadow-lg orbitron"
               >
                 {servicesCopy[activeIndex]}
               </motion.div>
-            </div>
+            </motion.div>
           </div>
         </div>
       )}

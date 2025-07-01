@@ -11,6 +11,7 @@ import MonochromeContactSection from "@/components/contact-section/monochrome-co
 // import PreFooterSection from "@/components/PreFooterSection"
 // import FooterSection from "@/components/FooterSection"
 import { TextGenerateEffect } from "@/components/TextGenerateEffect"
+import ScrollVelocity from "@/components/ScrollVelocity"
 
 export default function Home() {
   const heroRef = useRef<HTMLDivElement>(null)
@@ -45,16 +46,11 @@ export default function Home() {
         </div>
 
         <div className="min-h-[10vh] w-full"></div>
-        <div className="min-h-[80px] max-w-3xl mx-auto text-left">
-          <TextGenerateEffect
-            words={`Hanumatrix is a new-age hybrid agency born at the intersection of technology, tradition, community, and creativity. We empower startups, creators, and enterprises with tailored solutions that scale, evolve, and inspire.`}
-            className=""
-            inView={hasAnimated || isHeroOutOfView}
-            hasAnimated={hasAnimated}
-            onCompleteScrollLock={() => {
-              setScrollLocked(false);
-              setHasAnimated(true);
-            }}
+        <div className="min-h-[80px] w-full flex flex-col gap-0">
+          <ScrollVelocity
+            texts={["Grow Together", "Grow Together"]}
+            velocity={100}
+            className="custom-scroll-text"
           />
         </div>
 

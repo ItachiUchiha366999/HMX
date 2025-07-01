@@ -104,12 +104,12 @@ export default function HeroSection() {
 
       {/* SCROLL DOWN text below mascot */}
       <div className="absolute left-1/2 top-[78%] z-20 -translate-x-1/2 flex justify-center items-center w-full pointer-events-none select-none">
-        <span className="font-extrabold text-white text-base md:text-lg tracking-widest" style={{ fontFamily: 'Orbitron, sans-serif', letterSpacing: '0.2em' }}>SCROLL DOWN</span>
+        <span className="font-extrabold text-white text-base md:text-lg tracking-widest orbitron" style={{ fontFamily: 'Orbitron, sans-serif', letterSpacing: '0.2em' }}>SCROLL DOWN</span>
       </div>
 
       {/* HANUMATRIX background text */}
       <div className="absolute top-1/2 left-1/2 z-0 -translate-x-1/2 -translate-y-1/2 w-full flex justify-center items-center pointer-events-none select-none">
-        <span ref={bgTextRef} className="font-extrabold text-[8vw] text-white opacity-50 tracking-widest whitespace-nowrap" style={{ fontFamily: 'Orbitron, sans-serif' }}>HANUMATRIX</span>
+        <span ref={bgTextRef} className="font-extrabold text-[8vw] text-white opacity-50 tracking-widest orbitron" style={{ fontFamily: 'Orbitron, sans-serif' }}>HANUMATRIX</span>
       </div>
 
       {/* Removed heading, subheading, and buttons */}

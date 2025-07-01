@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 body {
-  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+  font-family: 'Orbitron', 'Helvetica Neue', Arial, sans-serif;
   overflow-x: hidden;
   cursor: none;
 }
@@ -189,4 +189,8 @@ body {
 .monochrome-input:focus {
   transform: scale(1.02);
   box-shadow: 0 0 20px rgba(255, 255, 255, 0.4), 0 0 40px rgba(255, 255, 255, 0.2);
+}
+
+.orbitron {
+  font-family: 'Orbitron', sans-serif;
 }

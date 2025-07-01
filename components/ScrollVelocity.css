@@ -1,0 +1,30 @@
+.parallax {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.scroller {
+  display: flex;
+  white-space: nowrap;
+  will-change: transform;
+  font-family: 'Orbitron', 'Inter', 'sans-serif';
+  font-weight: bold;
+  letter-spacing: 0.05em;
+  font-size: 2.5rem;
+  line-height: 1.2;
+  user-select: none;
+}
+
+.custom-scroll-text {
+  color: #fff;
+}
+
+@media (max-width: 600px) {
+  .scroller {
+    font-size: 1.5rem;
+  }
+} 
