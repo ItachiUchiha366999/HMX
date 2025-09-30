@@ -2,6 +2,11 @@
 @tailwind components;
 @tailwind utilities;
 
+html {
+  /* Lenis handles the smooth scrolling, so disable browser default */
+  scroll-behavior: auto;
+}
+
 body {
   font-family: Arial, Helvetica, sans-serif;
 }

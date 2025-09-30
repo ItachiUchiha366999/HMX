@@ -1,0 +1,20 @@
+--- vertical-cards.tsx.original
++++ vertical-cards.tsx
+@@ -5,6 +5,7 @@
+ import { X } from "lucide-react"
+ import HexagonHUD from "./components/HexagonHUD"
+ import { TechStackHUD } from "./components/TechStackHUD"
++import AnimatedGlobeSection from "./components/AnimatedGlobeSection"
+ 
+ interface ServiceCard {
+   id: number
+@@ -1934,6 +1935,9 @@
+           }
+         }
+       `}</style>
++      
++      {/* Animated Globe Section */}
++      <AnimatedGlobeSection />
+     </div>
+   )
+ }

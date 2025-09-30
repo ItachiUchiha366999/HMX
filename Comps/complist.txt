@@ -1,0 +1,5 @@
+1.https://codepen.io/supah/pen/rNKraQJ(Gallery)
+2.https://codepen.io/yudizsolutions/pen/bGzKbwm(Charecters)
+3.https://codepen.io/alig01/pen/WNLGogV(Text hover)
+4.https://codepen.io/pizza3/pen/NgXowe(on scroll for transition)
+6.https://codepen.io/filipz/pen/gbONezG(Text animation and styling)

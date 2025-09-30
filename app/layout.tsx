@@ -1,6 +1,7 @@
 import type React from "react"
 import type { Metadata } from "next"
 import "./globals.css"
+import { MonochromeCursor } from "@/components/monochrome-cursor"
 
 export const metadata: Metadata = {
   title: "Hanumatrix Website",
@@ -16,6 +17,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
+        <MonochromeCursor />
         {children}
       </body>
     </html>

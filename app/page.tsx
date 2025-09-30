@@ -1,45 +1,21 @@
 "use client"
 
-import { useRef, useEffect, useState } from "react"
-import { useInView } from "framer-motion"
+import { useRef } from "react"
 import Navbar from "@/components/Navbar"
 import HeroSection from "@/components/HeroSection"
-// import Image2Section from "@/components/Image2Section"
-// import AboutSection from "@/components/AboutSection"
-import ServicesSection from "@/components/ServicesSection"
-import MonochromeContactSection from "@/components/contact-section/monochrome-contact-section"
-// import PreFooterSection from "@/components/PreFooterSection"
-// import FooterSection from "@/components/FooterSection"
-import { TextGenerateEffect } from "@/components/TextGenerateEffect"
+import ServicesCarousel from "@/components/ServicesCarousel"
+import KPRStyleTeamSection from "@/components/KPRStyleTeamSection"
+import MonochromeContactSection from "@/components/MonochromeContactSection"
 import ScrollVelocity from "@/components/ScrollVelocity"
+import StarfieldBackground from "@/components/StarfieldBackground"
 
 export default function Home() {
   const heroRef = useRef<HTMLDivElement>(null)
-  const footerRef = useRef<HTMLDivElement>(null)
-  const isHeroOutOfView = useInView(heroRef, { margin: "0px 0px -100% 0px", amount: 0 })
-  const [scrollLocked, setScrollLocked] = useState(false)
-  const [hasAnimated, setHasAnimated] = useState(false)
-
-  useEffect(() => {
-    if (isHeroOutOfView) {
-      setScrollLocked(true)
-    }
-  }, [isHeroOutOfView])
-
-  useEffect(() => {
-    if (scrollLocked) {
-      document.body.style.overflow = 'hidden';
-    } else {
-      document.body.style.overflow = '';
-    }
-    return () => {
-      document.body.style.overflow = '';
-    }
-  }, [scrollLocked])
 
   return (
     <>
-      <Navbar heroRef={heroRef} footerRef={footerRef} />
+      <StarfieldBackground />
+      <Navbar heroRef={heroRef} />
       <main>
         <div ref={heroRef}>
           <HeroSection />
@@ -54,7 +30,10 @@ export default function Home() {
           />
         </div>
 
-        <ServicesSection />
+        <ServicesCarousel />
+
+        <KPRStyleTeamSection />
+
         <MonochromeContactSection />
       </main>
     </>

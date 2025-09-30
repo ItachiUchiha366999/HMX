@@ -58,6 +58,7 @@
 
 html {
   scroll-behavior: smooth;
+  background: #000000;
 }
 
 body {
@@ -78,7 +79,7 @@ html, body {
 .section-content {
   border-radius: 1.5rem;
   padding: 1rem;
-  background: #000000;
+  background: transparent;
 }
 
 /* Adjustable section heights */
@@ -116,4 +117,37 @@ html, body {
 
 .orbitron {
   font-family: 'Orbitron', sans-serif;
+}
+
+/* Cursor animation */
+@keyframes beacon-expand {
+  0% {
+    transform: scale(0);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+
+/* Monochrome button styles */
+.monochrome-button {
+  cursor: none;
+}
+
+.monochrome-input {
+  cursor: none;
+}
+
+/* Scoped cursor none ONLY for monochrome section */
+.monochrome *,
+.monochrome *::before,
+.monochrome *::after {
+  cursor: none !important;
+}
+
+/* Main background transparent for Three.js starfield */
+main {
+  background: transparent;
 }

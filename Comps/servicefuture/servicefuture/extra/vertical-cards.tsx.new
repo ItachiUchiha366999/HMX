@@ -1,0 +1,21 @@
+"use client"
+
+import React, { useEffect, useRef, useState, useCallback, useMemo } from "react"
+import { motion, AnimatePresence } from "framer-motion"
+import { gsap } from "gsap"
+import { X } from "lucide-react"
+import HexagonHUD from "./components/HexagonHUD"
+import { TechStackHUD } from "./components/TechStackHUD"
+import AnimatedGlobeSection from "./components/AnimatedGlobeSection"
+
+interface ServiceCard {
+  id: number
+  title: string
+  subtitle: string
+  description: string
+  category: string
+  year: string
+  client: string
+  services: string[]
+  techStack: string[]
+}

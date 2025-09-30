@@ -8,7 +8,7 @@ import {
   useVelocity,
   useAnimationFrame,
 } from "framer-motion";
-import "./ScrollVelocity.css";
+// CSS styles moved inline to avoid import issues
 
 interface VelocityMapping {
   input: [number, number];
@@ -121,6 +121,8 @@ export const ScrollVelocity: React.FC<ScrollVelocityProps> = ({
 
     const directionFactor = useRef<number>(1);
     useAnimationFrame((t, delta) => {
+      if (!delta) return; // Prevent issues with undefined delta
+
       let moveBy = directionFactor.current * baseVelocity * (delta / 1000);
 
       if (velocityFactor.get() < 0) {
@@ -136,17 +138,45 @@ export const ScrollVelocity: React.FC<ScrollVelocityProps> = ({
     const spans = [];
     for (let i = 0; i < numCopies!; i++) {
       spans.push(
-        <span className={className} key={i} ref={i === 0 ? copyRef : null}>
+        <span
+          className={className}
+          key={i}
+          ref={i === 0 ? copyRef : null}
+          style={{ color: '#fff' }}
+        >
           {children}
         </span>
       );
     }
 
     return (
-      <div className={parallaxClassName} style={parallaxStyle}>
+      <div
+        className={parallaxClassName}
+        style={{
+          width: '100%',
+          overflow: 'hidden',
+          position: 'relative',
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          ...parallaxStyle
+        }}
+      >
         <motion.div
           className={scrollerClassName}
-          style={{ x, ...scrollerStyle }}
+          style={{
+            x,
+            display: 'flex',
+            whiteSpace: 'nowrap',
+            willChange: 'transform',
+            fontFamily: "'Orbitron', 'Inter', 'sans-serif'",
+            fontWeight: 'bold',
+            letterSpacing: '0.05em',
+            fontSize: '2.5rem',
+            lineHeight: '1.2',
+            userSelect: 'none',
+            ...scrollerStyle
+          }}
         >
           {spans}
         </motion.div>

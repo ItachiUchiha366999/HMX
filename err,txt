@@ -1,0 +1,772 @@
+ ⨯ ./components/SciFiUI.tsx
+Error: Failed to read source code from E:\sid\Hanumatrix_f\Hanumatrix_shreyas\components\SciFiUI.tsx
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Import trace for requested module:
+./components/SciFiUI.tsx
+./components/HeroSection.tsx
+./app/page.tsx
+ ○ Compiling /_error ...
+ ⨯ ./components/SciFiUI.tsx
+Error: Failed to read source code from E:\sid\Hanumatrix_f\Hanumatrix_shreyas\components\SciFiUI.tsx
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Import trace for requested module:
+./components/SciFiUI.tsx
+./components/HeroSection.tsx
+./app/page.tsx
+ GET / 500 in 21ms
+ ⨯ ./components/SciFiUI.tsx
+Error: Failed to read source code from E:\sid\Hanumatrix_f\Hanumatrix_shreyas\components\SciFiUI.tsx
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Import trace for requested module:
+./components/SciFiUI.tsx
+./components/HeroSection.tsx
+./app/page.tsx
+ ⨯ ./components/SciFiUI.tsx
+Error: Failed to read source code from E:\sid\Hanumatrix_f\Hanumatrix_shreyas\components\SciFiUI.tsx
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Import trace for requested module:
+./components/SciFiUI.tsx
+./components/HeroSection.tsx
+./app/page.tsx
+ ⨯ ./components/SciFiUI.tsx
+Error: Failed to read source code from E:\sid\Hanumatrix_f\Hanumatrix_shreyas\components\SciFiUI.tsx
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Import trace for requested module:
+./components/SciFiUI.tsx
+./components/HeroSection.tsx
+./app/page.tsx
+ ⨯ ./components/SciFiUI.tsx
+Error: Failed to read source code from E:\sid\Hanumatrix_f\Hanumatrix_shreyas\components\SciFiUI.tsx
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Import trace for requested module:
+./components/SciFiUI.tsx
+./components/HeroSection.tsx
+./app/page.tsx
+ ⨯ ./components/monochrome-hero.tsx:6:1
+Module not found: Can't resolve './monochrome-contact-wizard'
+  4 | import { motion } from "framer-motion"
+  5 | import { Button } from "@/components/ui/button"
+> 6 | import { MonochromeContactWizard } from "./monochrome-contact-wizard"
+    | ^
+  7 | import { Instagram, Linkedin, Play, Menu } from "lucide-react"
+  8 | import { MonochromeAnimatedText, MonochromeGradientText } from "./monochrome-text-animations"
+  9 |
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./components/ContactSection.tsx
+./app/page.tsx
+ ✓ Compiled /_not-found in 3.4s (1533 modules)
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /_next/static/webpack/9c8be77297ef3b5d.webpack.hot-update.json 404 in 1357ms
+ GET / 200 in 111ms
+ GET / 200 in 174ms
+ GET /_next/static/css/app/layout.css?v=1758567276191 404 in 51ms
+ GET /_next/static/css/app/page.css?v=1758567276191 404 in 48ms
+ GET /_next/static/chunks/main-app.js?v=1758567276191 404 in 45ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 60ms
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 1198ms (1535 modules)
+ ⨯ Error: Cannot find module 'E:\sid\Hanumatrix_f\Hanumatrix_shreyas\.next\server\pages\_document.js'
+Require stack:
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\build\utils.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-middleware.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-server.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\start-server.js
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1401:15)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1057:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1062:22)
+    at Function._load (node:internal/modules/cjs/loader:1211:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1487:12)
+    at mod.require (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:135:16)
+    at requirePage (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js:109:84)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:72:65
+    at async Promise.all (index 0)
+    at async loadComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:71:33)
+    at async DevServer.findPageComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\load-components.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\build\\utils.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ]
+}
+ GET / 500 in 1288ms
+ ⨯ Error: Cannot find module 'E:\sid\Hanumatrix_f\Hanumatrix_shreyas\.next\server\pages\_document.js'
+Require stack:
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\build\utils.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-middleware.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-server.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\start-server.js
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1401:15)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1057:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1062:22)
+    at Function._load (node:internal/modules/cjs/loader:1211:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1487:12)
+    at mod.require (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:135:16)
+    at requirePage (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js:109:84)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:72:65
+    at async Promise.all (index 0)
+    at async loadComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:71:33)
+    at async DevServer.findPageComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\load-components.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\build\\utils.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ]
+}
+ ⨯ Error: Cannot find module 'E:\sid\Hanumatrix_f\Hanumatrix_shreyas\.next\server\pages\_document.js'
+Require stack:
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\build\utils.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-middleware.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-server.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\start-server.js
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1401:15)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1057:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1062:22)
+    at Function._load (node:internal/modules/cjs/loader:1211:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1487:12)
+    at mod.require (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:135:16)
+    at requirePage (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js:109:84)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:72:65
+    at async Promise.all (index 0)
+    at async loadComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:71:33)
+    at async DevServer.findPageComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\load-components.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\build\\utils.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ]
+}
+ ⨯ Error: Cannot find module 'E:\sid\Hanumatrix_f\Hanumatrix_shreyas\.next\server\pages\_document.js'
+Require stack:
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\build\utils.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-middleware.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-server.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\start-server.js
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1401:15)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1057:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1062:22)
+    at Function._load (node:internal/modules/cjs/loader:1211:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1487:12)
+    at mod.require (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:135:16)
+    at requirePage (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js:109:84)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:72:65
+    at async Promise.all (index 0)
+    at async loadComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:71:33)
+    at async DevServer.findPageComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\load-components.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\build\\utils.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ]
+}
+ GET /_next/static/chunks/fallback/webpack.js 500 in 57ms
+ GET /_next/static/chunks/fallback/main.js 500 in 55ms
+ GET /_next/static/chunks/fallback/react-refresh.js 500 in 57ms
+ ⨯ Error: Cannot find module 'E:\sid\Hanumatrix_f\Hanumatrix_shreyas\.next\server\pages\_document.js'
+Require stack:
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\build\utils.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-middleware.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-server.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\start-server.js
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1401:15)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1057:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1062:22)
+    at Function._load (node:internal/modules/cjs/loader:1211:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1487:12)
+    at mod.require (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:135:16)
+    at requirePage (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js:109:84)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:72:65
+    at async Promise.all (index 0)
+    at async loadComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:71:33)
+    at async DevServer.findPageComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\load-components.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\build\\utils.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ]
+}
+ ⨯ Error: Cannot find module 'E:\sid\Hanumatrix_f\Hanumatrix_shreyas\.next\server\pages\_document.js'
+Require stack:
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\build\utils.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-middleware.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-server.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\start-server.js
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1401:15)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1057:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1062:22)
+    at Function._load (node:internal/modules/cjs/loader:1211:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1487:12)
+    at mod.require (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:135:16)
+    at requirePage (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js:109:84)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:72:65
+    at async Promise.all (index 0)
+    at async loadComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:71:33)
+    at async DevServer.findPageComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\load-components.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\build\\utils.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ]
+}
+ GET /_next/static/chunks/fallback/pages/_app.js 500 in 39ms
+ GET /_next/static/chunks/fallback/pages/_error.js 500 in 36ms
+ ⨯ Error: Cannot find module 'E:\sid\Hanumatrix_f\Hanumatrix_shreyas\.next\server\pages\_document.js'
+Require stack:
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\build\utils.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-middleware.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-server.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\start-server.js
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1401:15)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1057:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1062:22)
+    at Function._load (node:internal/modules/cjs/loader:1211:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1487:12)
+    at mod.require (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:135:16)
+    at requirePage (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js:109:84)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:72:65
+    at async Promise.all (index 0)
+    at async loadComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:71:33)
+    at async DevServer.findPageComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\load-components.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\build\\utils.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ]
+}
+ GET / 500 in 38ms
+ ⨯ Error: Cannot find module 'E:\sid\Hanumatrix_f\Hanumatrix_shreyas\.next\server\pages\_document.js'
+Require stack:
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\build\utils.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-middleware.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-server.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\start-server.js
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1401:15)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1057:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1062:22)
+    at Function._load (node:internal/modules/cjs/loader:1211:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1487:12)
+    at mod.require (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:135:16)
+    at requirePage (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js:109:84)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:72:65
+    at async Promise.all (index 0)
+    at async loadComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:71:33)
+    at async DevServer.findPageComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\load-components.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\build\\utils.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ]
+}
+ ⨯ Error: Cannot find module 'E:\sid\Hanumatrix_f\Hanumatrix_shreyas\.next\server\pages\_document.js'
+Require stack:
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\build\utils.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-middleware.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-server.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\start-server.js
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1401:15)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1057:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1062:22)
+    at Function._load (node:internal/modules/cjs/loader:1211:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1487:12)
+    at mod.require (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:135:16)
+    at requirePage (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js:109:84)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:72:65
+    at async Promise.all (index 0)
+    at async loadComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:71:33)
+    at async DevServer.findPageComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\load-components.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\build\\utils.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ]
+}
+ ⨯ Error: Cannot find module 'E:\sid\Hanumatrix_f\Hanumatrix_shreyas\.next\server\pages\_document.js'
+Require stack:
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\build\utils.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-middleware.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-server.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\start-server.js
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1401:15)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1057:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1062:22)
+    at Function._load (node:internal/modules/cjs/loader:1211:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1487:12)
+    at mod.require (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:135:16)
+    at requirePage (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js:109:84)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:72:65
+    at async Promise.all (index 0)
+    at async loadComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:71:33)
+    at async DevServer.findPageComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\load-components.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\build\\utils.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ]
+}
+ ⨯ Error: Cannot find module 'E:\sid\Hanumatrix_f\Hanumatrix_shreyas\.next\server\pages\_document.js'
+Require stack:
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\build\utils.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-middleware.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-server.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\start-server.js
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1401:15)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1057:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1062:22)
+    at Function._load (node:internal/modules/cjs/loader:1211:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1487:12)
+    at mod.require (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:135:16)
+    at requirePage (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js:109:84)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:72:65
+    at async Promise.all (index 0)
+    at async loadComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:71:33)
+    at async DevServer.findPageComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\load-components.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\build\\utils.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ]
+}
+ ⨯ Error: Cannot find module 'E:\sid\Hanumatrix_f\Hanumatrix_shreyas\.next\server\pages\_document.js'
+Require stack:
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\build\utils.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-middleware.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-server.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\start-server.js
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1401:15)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1057:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1062:22)
+    at Function._load (node:internal/modules/cjs/loader:1211:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1487:12)
+    at mod.require (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:135:16)
+    at requirePage (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js:109:84)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:72:65
+    at async Promise.all (index 0)
+    at async loadComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:71:33)
+    at async DevServer.findPageComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\load-components.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\build\\utils.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ]
+}
+ GET /_next/static/chunks/fallback/webpack.js 500 in 92ms
+ GET /_next/static/chunks/fallback/main.js 500 in 83ms
+ GET /_next/static/chunks/fallback/react-refresh.js 500 in 82ms
+ GET /_next/static/chunks/fallback/pages/_app.js 500 in 81ms
+ GET /_next/static/chunks/fallback/pages/_error.js 500 in 80ms
+ ⨯ Error: Cannot find module 'E:\sid\Hanumatrix_f\Hanumatrix_shreyas\.next\server\pages\_document.js'
+Require stack:
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\build\utils.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-middleware.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-server.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\start-server.js
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1401:15)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1057:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1062:22)
+    at Function._load (node:internal/modules/cjs/loader:1211:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1487:12)
+    at mod.require (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:135:16)
+    at requirePage (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js:109:84)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:72:65
+    at async Promise.all (index 0)
+    at async loadComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:71:33)
+    at async DevServer.findPageComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\load-components.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\build\\utils.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ]
+}
+ GET / 500 in 31ms
+ ⨯ Error: Cannot find module 'E:\sid\Hanumatrix_f\Hanumatrix_shreyas\.next\server\pages\_document.js'
+Require stack:
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\build\utils.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-middleware.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-server.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\start-server.js
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1401:15)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1057:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1062:22)
+    at Function._load (node:internal/modules/cjs/loader:1211:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1487:12)
+    at mod.require (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:135:16)
+    at requirePage (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js:109:84)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:72:65
+    at async Promise.all (index 0)
+    at async loadComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:71:33)
+    at async DevServer.findPageComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\load-components.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\build\\utils.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ]
+}
+ ⨯ Error: Cannot find module 'E:\sid\Hanumatrix_f\Hanumatrix_shreyas\.next\server\pages\_document.js'
+Require stack:
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\build\utils.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-middleware.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-server.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\start-server.js
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1401:15)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1057:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1062:22)
+    at Function._load (node:internal/modules/cjs/loader:1211:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1487:12)
+    at mod.require (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:135:16)
+    at requirePage (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js:109:84)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:72:65
+    at async Promise.all (index 0)
+    at async loadComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:71:33)
+    at async DevServer.findPageComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\load-components.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\build\\utils.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ]
+}
+ ⨯ Error: Cannot find module 'E:\sid\Hanumatrix_f\Hanumatrix_shreyas\.next\server\pages\_document.js'
+Require stack:
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\build\utils.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-middleware.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-server.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\start-server.js
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1401:15)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1057:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1062:22)
+    at Function._load (node:internal/modules/cjs/loader:1211:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1487:12)
+    at mod.require (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:135:16)
+    at requirePage (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js:109:84)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:72:65
+    at async Promise.all (index 0)
+    at async loadComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:71:33)
+    at async DevServer.findPageComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\load-components.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\build\\utils.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ]
+}
+ ⨯ Error: Cannot find module 'E:\sid\Hanumatrix_f\Hanumatrix_shreyas\.next\server\pages\_document.js'
+Require stack:
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\build\utils.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-middleware.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-server.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\start-server.js
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1401:15)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1057:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1062:22)
+    at Function._load (node:internal/modules/cjs/loader:1211:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1487:12)
+    at mod.require (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:135:16)
+    at requirePage (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js:109:84)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:72:65
+    at async Promise.all (index 0)
+    at async loadComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:71:33)
+    at async DevServer.findPageComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\load-components.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\build\\utils.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ]
+}
+ ⨯ Error: Cannot find module 'E:\sid\Hanumatrix_f\Hanumatrix_shreyas\.next\server\pages\_document.js'
+Require stack:
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\build\utils.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-middleware.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\router-server.js
+- E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\lib\start-server.js
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1401:15)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1057:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1062:22)
+    at Function._load (node:internal/modules/cjs/loader:1211:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1487:12)
+    at mod.require (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:135:16)
+    at requirePage (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\require.js:109:84)
+    at E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:72:65
+    at async Promise.all (index 0)
+    at async loadComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\load-components.js:71:33)
+    at async DevServer.findPageComponentsImpl (E:\sid\Hanumatrix_f\Hanumatrix_shreyas\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\load-components.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\build\\utils.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'E:\\sid\\Hanumatrix_f\\Hanumatrix_shreyas\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ]
+}
+ GET /_next/static/chunks/fallback/webpack.js 500 in 81ms
+ GET /_next/static/chunks/fallback/main.js 500 in 77ms
+ GET /_next/static/chunks/fallback/react-refresh.js 500 in 76ms
+ GET /_next/static/chunks/fallback/pages/_app.js 500 in 75ms
+ GET /_next/static/chunks/fallback/pages/_error.js 500 in 73ms
